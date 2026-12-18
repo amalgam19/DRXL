@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office Automation for Association Management Firms | DRXL MGMT</title>
+<meta name="description" content="DRXL MGMT sets up deadline tracking and owner-request reply drafts for community association management firms in Miami-Dade and Broward, inside the Microsoft or Google applications they already use.">
+<link rel="canonical" href="https://drxlmgmt.com/automation/">
+<link rel="icon" href="/favicon.ico">
+<meta name="theme-color" content="#F3EEE4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F3EEE4;--ink:#141414;--body:#2C2A26;--muted:#4A4740;--rule:#B9B1A2;--soft:#D6CEBF;--navy:#1B2A41;--gold:#7D6228;--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--ink)}a:hover{color:var(--navy)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 32px}
+header.top{border-bottom:1px solid var(--ink)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.32em}
+.brand svg{width:30px;height:30px}
+.tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:48px;align-items:center;padding:72px 0 56px}
+.kicker{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 18px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(48px,7vw,80px);line-height:.96;letter-spacing:-.01em;margin:0 0 26px}
+h1 em,h2 em{color:var(--navy)}
+.lede{font-size:17px;line-height:1.7;color:var(--body);max-width:620px;margin:0}
+.hero .mark{justify-self:end;width:100%;max-width:220px}
+.cta{display:inline-block;margin-top:30px;padding:14px 26px;border:1px solid var(--ink);text-decoration:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.cta:hover{background:var(--ink);color:var(--paper)}
+section.row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;border-top:1px solid var(--rule);padding:32px 0 40px}
+.label .n{display:block;font-family:var(--serif);font-size:28px;font-weight:600;color:var(--gold);line-height:1;margin-bottom:6px}
+.label h2{margin:0;font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.grid2,.grid3,.grid4{display:grid;gap:32px}
+.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid3{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.grid4{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+h3{margin:0 0 8px}
+.h-serif{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1.1}
+.h-ital{font-family:var(--serif);font-size:22px;font-weight:600;font-style:italic;color:var(--navy)}
+.h-sans{font-size:15px;font-weight:600}
+p{margin:0;color:var(--body)}
+.small{font-size:14.5px}
+.know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;margin:0;padding:0;list-style:none}
+.know li{padding-bottom:12px;border-bottom:1px solid var(--soft)}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin:0 0 28px;padding:0;list-style:none}
+.creds li{padding:12px 0;border-bottom:1px solid var(--soft)}
+.creds strong{display:block;font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.2}
+.creds span{font-size:13px;color:var(--muted)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+label{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);padding:8px 0;border-radius:0}
+input:focus,textarea:focus{outline:none;border-bottom-color:var(--navy);box-shadow:0 1px 0 var(--navy)}
+textarea{min-height:110px;resize:vertical}
+.full{grid-column:1/-1}
+button{justify-self:start;font:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;padding:14px 28px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button:hover{background:var(--navy);border-color:var(--navy)}
+.hp{position:absolute;left:-9999px}
+footer.block{margin:24px 0 48px;display:grid;grid-template-columns:1.1fr 1.7fr 1.3fr .7fr;border:1px solid var(--ink)}
+footer.block>div{padding:16px 18px;border-right:1px solid var(--ink);display:flex;flex-direction:column;gap:6px}
+footer.block>div:last-child{border-right:0}
+.fl{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.fname{font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.1}
+.sheet{font-family:var(--serif);font-size:32px;font-weight:600;color:var(--navy);line-height:1}
+footer.block a{text-decoration:none}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.clips figure{margin:0}
+.clips video{width:100%;aspect-ratio:16/9;display:block;background:#0f1b2d;border:1px solid var(--ink)}
+.clips figcaption{font-size:14px;color:var(--body);margin-top:10px;line-height:1.5}
+.demo-note{font-size:13px;color:var(--muted);margin-top:14px}
+@media (max-width:820px){.clips{grid-template-columns:1fr}}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding:48px 0 40px}.hero .mark{justify-self:start;max-width:140px;order:-1}
+  section.row{grid-template-columns:1fr;gap:18px}
+  .grid2,.grid3,.know,.creds,form{grid-template-columns:1fr}
+  .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer.block{grid-template-columns:1fr 1fr}footer.block>div{border-bottom:1px solid var(--ink)}
+  .tag{display:none}
+}
+@media (max-width:480px){.wrap{padding:0 20px}.grid4{grid-template-columns:1fr}footer.block{grid-template-columns:1fr}footer.block>div{border-right:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://drxlmgmt.com/" aria-label="DRXL MGMT home">
+    <svg viewBox="0 0 300 300" aria-hidden="true"><g stroke="#141414" stroke-width="14" fill="none"><path d="M7 112V7h286v105"/><path d="M7 188v105h286V188"/></g><text x="150" y="182" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="300" font-size="110" fill="#141414">D</text></svg>
+    DRXL MGMT
+  </a>
+  <span class="tag">Office Automation · Miami-Dade &amp; Broward</span>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <p class="kicker">For community association management firms</p>
+      <h1>Less chasing.<br><em>More managing.</em></h1>
+      <p class="lede">In this line of work, it's rarely the big projects that cause trouble. It's the estoppel request that lands late on a Friday, the vendor certificate that expired months ago, the recertification date in a spreadsheet nobody has opened. I set up management offices so the applications they already use keep track of those things for them.</p>
+      <a class="cta" href="#contact">Start a conversation</a>
+    </div>
+    <svg class="mark" viewBox="0 0 300 300" role="img" aria-label="DRXL logo"><g stroke="#141414" stroke-width="7" fill="none"><path d="M3.5 112V3.5h293V112"/><path d="M3.5 188v108.5h293V188"/></g><text x="153" y="176" text-anchor="middle" font-family="DM Sans, sans-serif" font-weight="300" font-size="70" letter-spacing="34" fill="#141414">Drxl</text></svg>
+  </div>
+
+  <section class="row">
+    <div class="label"><span class="n">01</span><h2>Core services</h2></div>
+    <div class="grid2">
+      <div><h3 class="h-serif">Deadline tracking</h3><p>Inspections, recertifications, structural integrity reserve studies, insurance renewals, permits and contract expirations for every association, in one tracker. One email each weekday morning shows what's coming due.</p></div>
+      <div><h3 class="h-serif">Owner request replies</h3><p>Estoppel, questionnaire, insurance certificate and balance requests arrive with a reply already drafted, using your office's own fees and instructions. Your staff check it and send it.</p></div>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="label"><span class="n">02</span><h2>See it work</h2></div>
+    <div>
+      <div class="clips">
+        <figure><video src="inbox.mp4" poster="poster_inbox.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Owner requests with replies already drafted"></video><figcaption>Owner requests arrive with a reply already drafted, in English or Spanish, for staff to review.</figcaption></figure>
+        <figure><video src="briefing.mp4" poster="poster_briefing.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The weekday morning deadline email"></video><figcaption>The weekday morning email: what's overdue, what's due soon and what's waiting for approval.</figcaption></figure>
+        <figure><video src="deadlines.mp4" poster="poster_deadlines.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The deadline tracker with one-click approval"></video><figcaption>The tracker, with completed work waiting for one-click approval.</figcaption></figure>
+      </div>
+      <p class="demo-note">Recorded from a demo with fictional associations and owners.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="label"><span class="n">03</span><h2>Also available</h2></div>
+    <div class="grid3">
+      <div><h3 class="h-sans">Violations and notices</h3><p class="small">County, city and fire department notices moved from email into the tracker, each approved with one click.</p></div>
+      <div><h3 class="h-sans">Vendor insurance</h3><p class="small">Requests for updated certificates on schedule, and a heads-up before one expires.</p></div>
+      <div><h3 class="h-sans">Association dashboard</h3><p class="small">One page with each association's open items, so nothing depends on one person's memory.</p></div>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="label"><span class="n">04</span><h2>How it works</h2></div>
+    <div class="grid4">
+      <div><h3 class="h-ital">Walkthrough</h3><p class="small">I visit your office and learn how work moves today.</p></div>
+      <div><h3 class="h-ital">Setup</h3><p class="small">Built inside Microsoft 365 or Google Workspace, whichever you use.</p></div>
+      <div><h3 class="h-ital">Drafts-only test</h3><p class="small">Everything runs as drafts first, so your team sees it work.</p></div>
+      <div><h3 class="h-ital">Training</h3><p class="small">A short session for staff, plus an optional monthly care plan.</p></div>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="label"><span class="n">05</span><h2>Good to know</h2></div>
+    <ul class="know">
+      <li>Nothing is sent without your staff approving it.</li>
+      <li>No new software for your team to learn.</li>
+      <li>No accounting. It works alongside your management software.</li>
+      <li>You own the setup. It stays in your accounts.</li>
+    </ul>
+  </section>
+
+  <section class="row">
+    <div class="label"><span class="n">06</span><h2>Who you'd be working with</h2></div>
+    <div>
+      <ul class="creds">
+        <li><strong>Licensed Community Association Manager</strong><span>LCAM · State of Florida</span></li>
+        <li><strong>Project Management Professional</strong><span>PMP · Project Management Institute</span></li>
+        <li><strong>OSHA 30-Hour Construction Safety</strong><span>Occupational Safety and Health Administration</span></li>
+        <li><strong>Bachelor of Arts</strong><span>Florida International University</span></li>
+      </ul>
+      <p>I'm not a software company. I know what an estoppel requires, when a recertification comes due and how a Board reads a budget, so the setup is built around how an association office actually works, by someone who has done the job. I build automated office systems using AI to handle routine work, and the setup described here runs on real association work today.</p>
+    </div>
+  </section>
+
+  <section class="row" id="contact">
+    <div class="label"><span class="n">07</span><h2>Start a conversation</h2></div>
+    <form action="https://formspree.io/f/xojzawdz" method="POST">
+      <input type="hidden" name="_subject" value="Office automation inquiry (drxlmgmt.com/automation)">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
+      <div><label for="f-firm">Management firm</label><input id="f-firm" name="firm" autocomplete="organization"></div>
+      <div><label for="f-email">Email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
+      <div><label for="f-phone">Phone</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"></div>
+      <div class="full"><label for="f-msg">What takes up the most time in your office?</label><textarea id="f-msg" name="message"></textarea></div>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer class="block">
+    <div><span class="fl">Firm</span><span style="font-weight:600;font-size:13px;letter-spacing:.32em;margin-top:auto">DRXL MGMT</span></div>
+    <div><span class="fl">Prepared by</span><span class="fname">Hugo Delgado, <em style="font-weight:500">LCAM, PMP</em></span><span style="font-size:12px;color:var(--body)">Licensed Community Association Manager<br>Project Management Professional</span></div>
+    <div><span class="fl">Contact</span><a href="tel:+16452077426">(645) 207-7426</a><a href="mailto:info@drxlmgmt.com">info@drxlmgmt.com</a><a href="https://drxlmgmt.com/automation/">drxlmgmt.com/automation</a></div>
+    <div><span class="fl">Sheet</span><span class="sheet">A-01</span><span class="fl">Automation</span></div>
+  </footer>
+</main>
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll("video").forEach(v=>{v.removeAttribute("autoplay");v.pause();v.controls=true})}</script>
+</body>
+</html>
